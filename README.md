@@ -3,10 +3,10 @@
 从 [@Darlene-Alderson-FSOCIETY](https://gist.github.com/Darlene-Alderson-FSOCIETY) 的三个 gist 自动汇总，统一改写成标准分享链接，并生成 Clash / sing-box / Surge 配置。
 由 GitHub Actions 每 6 小时同步一次。
 
-- 更新时间：2026-12-19 12:06 UTC
-- 节点总数：**532**（去重后，单源 625 条）
-- 协议：vless 438, vmess 36, hysteria2 34, ss 21, trojan 3
-- 安全层：reality 299, tls 203, plain 21, none 9
+- 更新时间：2026-12-19 17:04 UTC
+- 节点总数：**431**（去重后，单源 524 条）
+- 协议：vless 328, vmess 42, hysteria2 36, ss 22, trojan 3
+- 安全层：reality 298, tls 103, plain 22, none 8
 
 ## 文件
 
@@ -30,21 +30,21 @@ https://raw.githubusercontent.com/lylywayr/node-pool/main/sub/singbox.json
 
 | 地区 | 数量 |
 | --- | --- |
-| RU | 243 |
-| US | 64 |
-| DE | 30 |
-| SE | 27 |
-| GB | 16 |
-| IT | 15 |
-| FI | 13 |
-| ES | 12 |
-| SG | 12 |
-| CH | 11 |
-| JP | 11 |
-| FR | 10 |
-| CA | 9 |
-| NL | 9 |
-| AU | 5 |
+| RU | 139 |
+| US | 60 |
+| DE | 39 |
+| JP | 24 |
+| SE | 15 |
+| CH | 14 |
+| FI | 14 |
+| GB | 14 |
+| IT | 14 |
+| ES | 11 |
+| SG | 11 |
+| NL | 10 |
+| CA | 8 |
+| FR | 7 |
+| PL | 6 |
 
 ## 说明
 
